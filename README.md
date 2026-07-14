@@ -196,7 +196,7 @@ Required controls include:
 - [ ] Human-review workflow
 - [ ] Azure deployment
 
-## Resume Value
+## Value
 
 This project demonstrates:
 
